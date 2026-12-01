@@ -16,7 +16,7 @@ print(result) #(3,2)
 quot, remain = result
 print(quot, remain) # Unpacking, output: 3 2
 
-#Record Function to find Number of Names, Max and Min Value
+#Record Function to find Number of Names, Max and Min Values
 def summarize(record):
     values = ()
     names = ()
