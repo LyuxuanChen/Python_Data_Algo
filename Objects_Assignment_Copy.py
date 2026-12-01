@@ -40,6 +40,7 @@ list = [1,2]
 prev = list
 list += [3] #Here prev and list stayes the same, operates in place
 # list = list +[3] This is different, creates a new object
+# += is the same as list.extend([3])
 print(prev, list)
 print(prev is list)
 
