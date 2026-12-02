@@ -154,3 +154,10 @@ print(sorted(alp)) #Doesn't change original list
 print (alp)
 alp.sort() # Changes original list in place
 print(alp)
+
+
+#Joining ignores the first
+s = '-'.join(['A', 'B', 'C'])  # 'A-B-C'
+f = ''.join(['A', 'B', 'C'])   # 'ABC'
+print(s)
+print(f)

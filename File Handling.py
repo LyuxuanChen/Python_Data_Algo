@@ -46,7 +46,9 @@ with open('demo_results.txt', 'w', encoding = 'utf-8') as file:
         outcome = random.choice(('pass', 'retry'))
         file.write(f'{i}, {outcome}\n')
 with open('demo_results.txt', 'r', encoding = 'utf-8') as file:
-    print(file.read(), end='')
+    print(file.read(), end='') #this end = '' removes the final \n
+
+
 
 
 
