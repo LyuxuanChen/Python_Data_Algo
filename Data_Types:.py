@@ -101,3 +101,4 @@ print(set1 ^ set2) # Element in exactly one set
 fruits = ('apple', 'orange', 'pear', 'banana')
 for i, val in enumerate(fruits):
     print(i, '=', val)
+
