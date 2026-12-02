@@ -39,7 +39,7 @@ if odd%2 == 1:
     print("is odd")
 
 #Comparison Returns Boolean Values:
-yesorno = 1 == 0 #Stores false
+yesorno = 1 == 0 # Stores false
 print(yesorno)
 
 #Converting Data Types:
