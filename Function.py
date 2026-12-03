@@ -1,4 +1,6 @@
-def show_product(x,y):
+def show_product(x: int,y:int) -> int: #Data type hints isn't enforced
+    #Here the x,y the names are the Parameter
+    #Arguments are specific values supplied, such as 3,4
     print(x*y)
 def multiply(x,y):
     return x*y
@@ -29,3 +31,56 @@ records = ((2, 'Ada'), (5, 'Ben'), (4, 'Ada'))
 result = summarize(records)
 print(result)
 
+def energy_kwh(watts, hours=1): # Default uses hours = 1 if no other values supplied
+    return watts*hours/1000
+print(energy_kwh(750))
+print(energy_kwh(750, hours=2))
+print(energy_kwh(hours=2, watts = 750))
+
+# def energy_kwh(hours=1, watts): # This is not allowed, parameter without default must be first
+
+
+#Map Function: map(function, iterable) iterable can be tuples, lists, set
+def to_fahren(celsius):
+    return celsius*9/5+32
+values = [10,20,30]
+mapped = map(to_fahren, values) #map is an iterator
+print(next(mapped)) #Next calls map once, and iterates one unit right
+print(list(mapped))
+
+#Make taking multiple inputs and stops:
+def energy_kwh(watts, hours):
+    return watts*hours/1000
+powers = [750, 1000, 500]
+hour = [2,3]
+print(list(map(energy_kwh, powers, hour))) #only two outputs
+
+#Parameter of a function can receive other functions:
+def apply_all(action, values):
+    results = []
+    for value in values:
+        results.append(action(value))
+    return results
+def doub(value):
+    return value*2
+print(apply_all(doub, [1,2,3]))
+
+#Lambda Syntax:
+#Creates a function object
+#Example
+#regular:
+def double(x):
+    return x*2
+print(list(map(double, [1,2,3])))
+#Lambda:
+print(list(map(
+    lambda x: x*2,[1,2,3]
+)))
+
+#Example:
+make_multiplier = lambda factor: (lambda value: value*factor)
+#same as:
+def make_multiplier(factor):
+    def multiply(value):
+        return value*factor
+    return multiply
