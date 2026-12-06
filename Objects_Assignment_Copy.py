@@ -228,3 +228,12 @@ print(random.choice(('pass', 'retry')))
 
 rolls = [random.randint(1,6) for i in range (5)]
 print(rolls)
+
+
+team = ["Kit", "Dirk", [1,2,3]]
+backup = team.copy()
+team[0] = "Kitty"
+team[2].append(4)
+print("team:", team)
+print("backup:", backup)
+print("Same list:", team is backup)
