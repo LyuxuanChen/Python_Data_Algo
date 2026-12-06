@@ -237,3 +237,20 @@ team[2].append(4)
 print("team:", team)
 print("backup:", backup)
 print("Same list:", team is backup)
+
+#Deep Copy:
+import copy
+rows = [[1, 2], [3, 4]]
+backup = copy.deepcopy(rows)
+rows[0].append(9)
+print("rows:", rows)
+print("backup:", backup)
+print("Same first row:", rows[0] is backup[0])
+#VS Shallow
+import copy
+rows = [[1, 2], [3, 4]]
+backup = rows.copy()
+rows[0].append(9)
+print("rows:", rows)
+print("backup:", backup)
+print("Same first row:", rows[0] is backup[0])

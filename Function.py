@@ -84,3 +84,37 @@ def make_multiplier(factor):
     def multiply(value):
         return value*factor
     return multiply
+
+#integer variable not shared across
+def add_bonus(amount):
+    amount = amount + 1000
+    print("inside:", amount)
+salary = 20000
+add_bonus(salary)
+print("outside:", salary)
+
+#Changing to global:
+def add_bonus(amount):
+    global salary
+    salary = amount + 1000
+    print("inside:", salary)
+
+salary = 20000
+add_bonus(salary)
+print("outside:", salary)
+
+
+#List shared
+def add_reading(values):
+    values.append(22)
+    print("inside:", values)
+readings = [20, 21]
+add_reading(readings)
+print("outside:", readings)
+
+#The 20000 is extracted first, so not linked to the list anymore during function
+def add_bonus(amount):
+    amount = amount + 1000
+salaries = [20000, 30000]
+add_bonus(salaries[0])
+print(salaries)
