@@ -94,6 +94,9 @@ print("123".isdecimal()) # Check if it is 0-9 numbers
 
 # Remove Leading and Ending Spaces: .strip()
 print("    T E S T   ".strip())
+print("<html>helloSSSS<|html>".strip("html<>"))
+#elloSSSS<|
+#removes all characters from the stirp() until not found
 
 print("hello world".replace("world", "python"))
 
